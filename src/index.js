@@ -4,11 +4,12 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import './output.css';
 import Hero from './ui/Hero';
+import Mac from './ui/Mac';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Mac/>
   </React.StrictMode>
 );
 
