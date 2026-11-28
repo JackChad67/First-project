@@ -103,12 +103,12 @@ function Mac() {
               }}>
               <img src="music.png" alt="finder" className="size-12 p-1" />
             </button>
-            <a href="#">
-              <img src="message.png" alt="finder" className="size-12" />
-            </a>
-            <a href="#">
-              <img src="contact.png" alt="finder" className="size-12 p-1 " />
-            </a>
+            <button type="button" aria-label="Messages">
+              <img src="message.png" alt="" className="size-12" />
+            </button>
+            <button type="button" aria-label="Contacts">
+              <img src="contact.png" alt="" className="size-12 p-1 " />
+            </button>
             <button
               onClick={() => {
                 setPhotos(!photos);
@@ -127,9 +127,9 @@ function Mac() {
                 className="size-12 p-0.5 active:scale-95"
               />
             </button>
-            <a href="#">
-              <img src="find.png" alt="finder" className="size-12 p-1" />
-            </a>
+            <button type="button" aria-label="Find">
+              <img src="find.png" alt="" className="size-12 p-1" />
+            </button>
             <button onClick={() => {
                 setVscode(!vscode);
                 setAppstore(false);
@@ -146,13 +146,13 @@ function Mac() {
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
             </button>
-            <a href="#">
+            <button type="button" aria-label="Notion">
               <img
                 src="notion.png"
-                alt="finder"
+                alt=""
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
-            </a>
+            </button>
             <button onClick={() => {
                 setGpt(!gpt);
                 setAppstore(false);
@@ -174,32 +174,24 @@ function Mac() {
 
         <div className="absolute top-0 left-0 w-full px-2 py-0.5 flex justify-between items-center text-white bg-linear-to-t to-black/40">
           <div className="flex gap-4 items-center">
-            <a href="#">
-              <img src="apple.png" alt="logo" className="h-4 invert" />
-            </a>
-            <a href="">Finder</a>
-            <a href="">File</a>
-            <a href="">Edit</a>
-            <a href="">View</a>
-            <a href="">Go</a>
-            <a href="">Window</a>
-            <a href="">Help</a>
+            <button type="button" aria-label="Apple menu">
+              <img src="apple.png" alt="" className="h-4 invert" />
+            </button>
+            <button type="button">Finder</button>
+            <button type="button">File</button>
+            <button type="button">Edit</button>
+            <button type="button">View</button>
+            <button type="button">Go</button>
+            <button type="button">Window</button>
+            <button type="button">Help</button>
           </div>
           <div className="flex gap-2 items-center">
-            <a href="">
-              <IoBatteryHalf className="text-2xl mx-0.5 pt-0.5T" />
-            </a>
-            <a href="">
-              <img src="wifi.png" alt="siri" className="h-4 mx-1 invert" />
-            </a>
-            <a href="">
-              <img src="control.png" alt="siri" className="h-4 mx-1 invert" />
-            </a>
-            <a href="">
-              <img src="siri2.png" alt="siri" className="h-4 mx-1" />
-            </a>
-            <a href="">Sat 14 Nov</a>
-            <a href="">8:10 PM</a>
+            <button type="button" aria-label="Battery"><IoBatteryHalf className="text-2xl mx-0.5 pt-0.5T" /></button>
+            <button type="button" aria-label="Wi-Fi"><img src="wifi.png" alt="" className="h-4 mx-1 invert" /></button>
+            <button type="button" aria-label="Control center"><img src="control.png" alt="" className="h-4 mx-1 invert" /></button>
+            <button type="button" aria-label="Siri"><img src="siri2.png" alt="" className="h-4 mx-1" /></button>
+            <button type="button">Sat 14 Nov</button>
+            <button type="button">8:10 PM</button>
           </div>
         </div>
 
